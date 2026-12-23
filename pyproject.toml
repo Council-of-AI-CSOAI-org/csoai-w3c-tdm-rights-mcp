@@ -20,8 +20,8 @@ classifiers = [
 dependencies = ["mcp[cli]>=1.3.0"]
 
 [project.urls]
-Homepage = "https://meok.ai/governance"
-Repository = "https://github.com/CSOAI-ORG/meok-w3c-tdm-rights-mcp"
+Homepage = "https://meok.ai"
+Repository = "https://github.com/Council-of-AI-CSOAI-org/csoai-w3c-tdm-rights-mcp"
 
 [project.scripts]
 meok-w3c-tdm-rights-mcp = "server:main"
